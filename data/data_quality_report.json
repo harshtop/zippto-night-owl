@@ -1,0 +1,18 @@
+{
+  "raw_order_rows": 340249,
+  "exact_duplicate_rows": 1133,
+  "duplicate_order_id_extra_rows_removed": 3702,
+  "unique_order_id_rows_after_deduplication": 336547,
+  "raw_utc_timestamp_rows": 102224,
+  "raw_naive_timestamp_rows_assumed_ist": 238025,
+  "unknown_city_after_mapping": 0,
+  "test_rows": 900,
+  "status_counts_after_deduplication": {
+    "DELIVERED": 317851,
+    "REFUNDED": 10005,
+    "CANCELLED": 8691
+  },
+  "delivered_non_test_orders": 316981,
+  "refund_rows_kept_separate": 10005,
+  "note": "Duplicates identified by order_id; app row preferred when both app and legacy_pos exist. UTC timestamps converted to IST; naive timestamps treated as IST."
+}
